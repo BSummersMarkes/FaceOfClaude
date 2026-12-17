@@ -1,0 +1,53 @@
+{
+  "name": "claude-face",
+  "displayName": "Claude face",
+  "description": "A murmuration that shows what Claude Code is doing, shaped by the work you've done together.",
+  "version": "0.1.1",
+  "publisher": "beno-local",
+  "license": "UNLICENSED",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "claudeFace",
+          "title": "Claude face",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "claudeFace": [
+        {
+          "type": "webview",
+          "id": "claudeFace.view",
+          "name": "Claude face"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "claudeFace.show",
+        "title": "Claude face: Show"
+      },
+      {
+        "command": "claudeFace.openDataFolder",
+        "title": "Claude face: Open data folder"
+      },
+      {
+        "command": "claudeFace.rebuild",
+        "title": "Claude face: Rebuild from log"
+      },
+      {
+        "command": "claudeFace.reset",
+        "title": "Claude face: Reset memory"
+      }
+    ]
+  }
+}
